@@ -6,3 +6,6 @@ COVIR unterstützt Mediziner im ambulanten und klinischen Bereich dabei, anhand 
 ## Annahmen und Einschränkungen
 Folgende Annahmen wurden hierbei getroffen:
 * Es sind noch keine Antigen- oder PCR-Tests verfügbar
+
+## Hypothesen
+...todo...
