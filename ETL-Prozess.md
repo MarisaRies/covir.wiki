@@ -11,8 +11,8 @@ Als Quellenmaterial wurden CSV-Dateien mit generierten Daten des Synthea-Projekt
 Die Auswahl der benötigten Daten orientiert sich an den zu klärenden Hypothesen (siehe [Startseite](https://github.com/MarisaRies/covir/wiki)).
 Das resultierende Stern-Schema wird im Folgenden erläutert.
 
-<<Mappingtabelle-1>>
-<<Mappingtabelle-1>>
+<Mappingtabelle-1>
+<Mappingtabelle-2>
 
 # Transformation der Daten
 
