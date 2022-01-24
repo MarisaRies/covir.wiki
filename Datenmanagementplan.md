@@ -120,14 +120,14 @@ marisa.ries@master-bids.de
 
 
 
-## 3. Datenmanagement
+# 3. Datenmanagement
 
-### 3.1 Datenerhebung (Daten generieren und bearbeiten)
+## 3.1 Datenerhebung (Daten generieren und bearbeiten)
 
-#### Beschreibung der zu erhebenden Forschungsdaten
+### Beschreibung der zu erhebenden Forschungsdaten
 Die Analyse basiert auf generierten Daten des Synthea-Projekts. Übliche Regelungen zur Verarbeitung von Gesundheitsdaten (nach DSGVO) entfallen daher bei diesem Projekt. Ebenso sind Einwilligungen von Patienten zur Verwendung von Daten nicht notwendig.
 
-#### Folgende Variablen werden erhoben:
+### Folgende Variablen werden erhoben:
 Zur Klärung der aufgestellten Hypothesen werden folgende Daten erhoben:
 * Patientenstammdaten
 * Daten zu medizinischen Untersuchungen (z.b. Grund/Art der Untersuchung, festgestellte Symptome, etc..)
@@ -138,7 +138,7 @@ Zur Klärung der aufgestellten Hypothesen werden folgende Daten erhoben:
 
 Eine detaillierte Dokumentation der Datenstruktur und Datentypen wird auf der Seite [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2022TeamB/wiki/Quelldatenmodell) bereitgestellt.
 
-#### Verarbeitungsschritte der Rohdaten und Datenanalyse
+### Verarbeitungsschritte der Rohdaten und Datenanalyse
 Üblicherweise müssen Rohdaten aufwendig aufbereitet werden, damit diese im Rahmen einer wissenschaftlichen Untersuchung konsistente und unverfälschte Ergebnisse liefern. Dazu zählt
 * Transformation in einheitliches Datenformat
 * Bereinigung von Daten (eventuell Füllen von Lücken, korrigieren von Datenfehlern, etc.)
@@ -149,15 +149,15 @@ Die Verwendung von synthetisch erzeugten Daten, welche nach einheitlichen Regeln
 
 Die statistische Analyse erfolgt mit …<TODO>
 
-#### Maßnahmen zur Qualitätssicherung
+### Maßnahmen zur Qualitätssicherung
 Qualitätssicherung muss unter den Aspekten Struktur und Semantik betrieben werden.
 Strukturelle Qualitätssicherung wurde im obigen Absatz beschrieben. Da die verwendeten Daten generiert sind, werden keine Schritte notwendig.
 Semantische Qualitätssicherung dient der Klärung, ob die erhobenen Daten zur Analyse der aufgestellten Hypothesen taugen oder nicht. Hier ist vor allem eine ausreichende Datenvarianz sowie notwendige Attribute zu berücksichtigen. Die semantische Qualität der Daten wurde Stichprobenhaft mittels SQL Anfragen geprüft und für gut befunden. 
 
-### 3.2. Datenspeicherung und Datenzugriff
+## 3.2. Datenspeicherung und Datenzugriff
 
 
-#### Datenorganisation inklusive Versionierung
+### Datenorganisation inklusive Versionierung
 
 Die Ordnerstruktur ist hierarchisch klar organisiert.
 Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:
@@ -167,18 +167,18 @@ Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar 
 
 
 
-#### Datenerhaltung (inkl. Speicherung und Backup)
+### Datenerhaltung (inkl. Speicherung und Backup)
 
 Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.
 Das Backup erfolgt 1mal wöchentlich.
 
 
-#### Zugriffssicherheit
+### Zugriffssicherheit
 
 Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers
 Beschreibung des Rechtemanagements (Beratung IT?)
 
-### 3.3. Datendokumentation und Metadaten erstellen
+## 3.3. Datendokumentation und Metadaten erstellen
 Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in… in Zusammenarbeit mit …
 Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
 Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
@@ -188,9 +188,9 @@ Auflistung der Ergebnisdateien
 Metadaten werden in einem XML Schema zur Verfügung gestellt.
 
 
-### 3.4. Data Sharing
+## 3.4. Data Sharing
 
-#### Publikation, Verfügbarmachung der Daten
+### Publikation, Verfügbarmachung der Daten
 
 Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über …
 
@@ -199,11 +199,8 @@ Lizenztyp: Creative Commons CC BY Lizenz.
 Urheberrechte: ?
 
 
-#### Langzeitarchivierung
+### Langzeitarchivierung
 
 Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre wo abgelegt.
 Die zu erwartende Gesamtgröße beträgt maximal xx GB.
 Zusätzlich werden alle Daten intern abgelegt unter ….
-
-
-
