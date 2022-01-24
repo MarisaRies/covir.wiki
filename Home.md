@@ -6,4 +6,12 @@ Folgende Annahmen wurden hierbei getroffen:
 * Es sind noch keine Antigen- oder PCR-Tests verfügbar
 
 # Hypothesen
-...todo...
+1. Geriatrische Patienten (65+) erkranken häufiger an Covid-19.
+2. Kardial vorerkrankte Patienten erleiden häufiger einen schweren Verlauf mit Covid-19.
+3. Patienten mit Fieber, Hypoxämie und Tachycardi haben eine hohe Wahrscheinlichkeit an Covid-19 erkrankt zu sein.
+4. Influenza-immunisierte Patienten erkranken weniger häufig an Covid-19.
+
+Definition "schwerer Verlauf":
+* Behandlungsdauer > 6 Tage (siehe careplans)
+* Intubation erfolgt (siehe code 371908008 + reason code 389087006 aus procedures)
+* Art der Aufnahme (stationär + emergency aus encounters)
