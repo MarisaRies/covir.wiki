@@ -24,7 +24,7 @@ Projekt ID
    <td>Projektbeschreibung mit Datensatzbeschreibung
    </td>
    <td>
-Siehe [Startseite](https://github.com/MarisaRies/covir/wiki)
+Siehe Startseite
    </td>
   </tr>
   <tr>
@@ -60,12 +60,7 @@ Siehe [Startseite](https://github.com/MarisaRies/covir/wiki)
   <tr>
    <td>Relevante Policies (falls vorhanden)
    </td>
-   <td>
-<em>Research Data Policy:</em><p>
-<em>Richtlinien für das Management von Forschungsdaten</em><p>
-<em>Z.B. DIZ Geschäftsordnung/Nutzungsordnung</em><p>
-<p>
-?<p>
+   <td>n.a.
    </td>
   </tr>
   <tr>
@@ -96,10 +91,7 @@ Siehe [Startseite](https://github.com/MarisaRies/covir/wiki)
   </tr>
 </table>
 
-
-
-
-## 2. Verantwortlichkeiten (Kontaktdaten)
+# 2. Verantwortlichkeiten (Kontaktdaten)
 
 <table>
   <tr>
@@ -122,26 +114,6 @@ Rastatter Str. 17-19<p>
 marisa.ries@master-bids.de
    </td>
    <td>
-   </td>
-  </tr>
-  <tr>
-   <td>
-<em>DIZ, optional?</em><P>
-<em>Datenmanager?</em><P>
-   </td>
-   <td>Tanja Lüthi
-   </td>
-   <td>
-   </td>
-  </tr>
-  <tr>
-   <td>
-<em>DIZ, optional?</em><P>
-<em>Datenmanager?</em><P>
-   </td>
-   <td>Lukas ?
-   </td>
-   <td>Organisation des Datenmanagements und der sicheren Speicherung und Langzeitarchivierung der generierten digitalen Forschungsdaten
    </td>
   </tr>
 </table>
