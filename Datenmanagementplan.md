@@ -5,7 +5,7 @@
    <td>
 Projekt ID
    </td>
-   <td>WS21-22-TeamB
+   <td>WS21-22-RIES
    </td>
   </tr>
   <tr>
@@ -24,20 +24,7 @@ Projekt ID
    <td>Projektbeschreibung mit Datensatzbeschreibung
    </td>
    <td>
-<em>Warum werden Daten erhoben ?</em><p>
-<em>Für wen nützlich ?</em><p>
-COVIR unterstützt Mediziner im ambulanten und klinischen Bereich dabei, anhand von ML ermittelten Faktoren, Covid-19 erkrankte Patienten schnell und möglichst eindeutig zu identifizieren.<p>
-Die Analyse basiert auf generierten Daten des Synthea-Projekts. Diese Datengrundlage bietet einige Vereinfachungen in der Herangehensweise. Es wird weder das Einverständnis der Patienten benötigt, noch ein Votum der Ethik-Kommission.<p>
-Folgende Hypothesen sollen überprüft werden:<p>
-1. Geriatrische Patienten (65+) erkranken häufiger an Covid-19.<p>
-2. Kardial vorerkrankte Patienten erleiden häufiger einen schweren Verlauf mit Covid-19.<p>
-3. Patienten mit Fieber, Hypoxämie und Tachycardi haben eine hohe Wahrscheinlichkeit an Covid-19 erkrankt zu sein.<p>
-4. Influenza-immunisierte Patienten erkranken weniger häufig an Covid-19.<p>
-<p>
-"Schwere Verläufe" werden dabei folglich definiert:<p>
-- Behandlungsdauer > 6 Tage (siehe careplans)<p>
-- Intubation erfolgt (siehe code 371908008 + reason code 389087006 aus procedures)<p>
-- Art der Aufnahme (stationär + emergency aus encounters)<p>
+Siehe [Startseite](https://github.com/MarisaRies/covir/wiki)
    </td>
   </tr>
   <tr>
