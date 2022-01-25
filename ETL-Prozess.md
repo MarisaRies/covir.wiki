@@ -9,12 +9,18 @@ Mithilfe des ETL-Prozesses (Extract-Transform-Load) wird die (teils universelle)
 Als Quellenmaterial wurden CSV-Dateien mit generierten Daten des Synthea-Projekts verwendet. Deren Datenstruktur wird im Abschnitt [Quelldatenmodell](https://github.com/MarisaRies/covir/wiki/Quelldatenmodell) erläutert.
 
 Die Auswahl der benötigten Daten orientiert sich an den zu klärenden Hypothesen (siehe [Startseite](https://github.com/MarisaRies/covir/wiki)).
+
+Während der Extraktion werden nur die Tabellen und die Spalten berücksichtigt, die relevante Daten beinhalten. Alles andere wird weggelassen, damit das Data-Warehouse nicht unnötig groß wird, mit wenig Aufwand synchron mit den den Datenquellen gehalten werden kann und performant auf Anfragen reagiert.
+
 Das resultierende Stern-Schema wird im Folgenden erläutert.
 
 Mappingtabelle-1 ...
+
 Mappingtabelle-2 ...
 
 # Transformation der Daten
+
+
 
 # Bereinigung der Daten
 
