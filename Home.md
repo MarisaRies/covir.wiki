@@ -8,7 +8,7 @@ Folgende Annahmen wurden hierbei getroffen:
 # Hypothesen
 1. Geriatrische Patienten (65+) erkranken häufiger an Covid-19.
 2. Kardial vorerkrankte Patienten erleiden häufiger einen schweren Verlauf mit Covid-19.
-3. Patienten mit Fieber, Hypoxämie und Tachycardi haben eine hohe Wahrscheinlichkeit an Covid-19 erkrankt zu sein.
+3. Patienten mit Fieber, Hypoxämie und Tachycardiahaben eine hohe Wahrscheinlichkeit an Covid-19 erkrankt zu sein.
 4. Influenza-immunisierte Patienten erkranken weniger häufig an Covid-19.
 
 Definition "schwerer Verlauf":
