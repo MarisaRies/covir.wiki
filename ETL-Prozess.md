@@ -20,7 +20,8 @@ Mappingtabelle-2 ...
 # Transformation der Daten
 
 ## Normalisierung der Daten
-nicht benötigt!
+z.b. auch pseudonymisierung der daten
+wird ausgelassen
 
 ## Bereinigung der Daten
 z.b. wenn Deathdate leer = today
