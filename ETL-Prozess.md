@@ -28,6 +28,8 @@ wird ausgelassen
 ## Bereinigung der Daten
 z.b. wenn Deathdate leer = today
 
+z.b. Alter bei vorhandenem Deathdate berprüfen
+
 ## Anreichern der Daten
 z.b. Alter berechnen
 
