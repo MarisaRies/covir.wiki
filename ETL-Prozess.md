@@ -26,7 +26,7 @@ z.b. auch pseudonymisierung der daten
 wird ausgelassen
 
 ## Bereinigung der Daten
-z.b. wenn Deathdate leer = today
+z.b. wenn Deathdate leer = today (als temporäre spalte)
 
 z.b. Alter bei vorhandenem Deathdate berprüfen
 
