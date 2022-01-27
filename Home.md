@@ -10,6 +10,7 @@ Folgende Annahmen wurden hierbei getroffen:
 2. Kardial vorerkrankte Patienten erleiden häufiger einen schweren Verlauf mit Covid-19.
 3. Patienten mit Fieber, Hypoxämie und Tachycardiahaben eine hohe Wahrscheinlichkeit an Covid-19 erkrankt zu sein.
 4. Influenza-immunisierte Patienten erkranken weniger häufig an Covid-19.
+5. Die Mortalität von Covid-19 ist geringer als 5%
 
 Definition "schwerer Verlauf":
 * Behandlungsdauer > 6 Tage (siehe careplans)
