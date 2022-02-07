@@ -15,21 +15,11 @@ Projekt ID
    </td>
   </tr>
 </table>
-<table>
-  <tr>
-   <td>Projekttitel
-   </td>
-   <td>Covid-19 Increased Risk Facts
-   </td>
-  </tr>
-  <tr>
-   <td>Projektbeschreibung mit Datensatzbeschreibung
-   </td>
-   <td>
-Siehe Startseite
-   </td>
-  </tr>
-</table>
+
+Projekttitel: Covid-19 Increased Risk Facts
+Projektbeschreibung mit Datensatzbeschreibung:
+COVIR unterstützt Mediziner im ambulanten und klinischen Bereich dabei, anhand von ML ermittelten Faktoren, Covid-19 erkrankte Patienten schnell und möglichst eindeutig zu identifizieren.
+
 <table>
   <tr>
    <td>Projektlaufzeit (Beginn/Ende)
