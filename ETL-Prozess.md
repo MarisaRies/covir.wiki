@@ -11,15 +11,12 @@ Die Auswahl der benötigten Daten orientiert sich an den zu klärenden Hypothese
 
 Während der Extraktion werden nur die Tabellen und die Spalten berücksichtigt, die relevante Daten beinhalten. Alles andere wird weggelassen, damit das Data-Warehouse nicht unnötig groß wird, mit wenig Aufwand synchron mit den den Datenquellen gehalten werden kann und performant auf Anfragen reagiert.
 
+# Transformation der Daten
+Um analytische Abfragen im Data-Warehouse zu vereinfachen, wird das relationale Modell der Datenquelle in ein Sternschema transformiert
 Das resultierende Stern-Schema wird im Folgenden erläutert.
 
-Mappingtabelle-1 ...
-
-Mappingtabelle-2 ...
-
+Schema-Darstellung
 Vorteile Sternschema....
-
-# Transformation der Daten
 
 ## Normalisierung der Daten
 z.b. auch pseudonymisierung der daten
