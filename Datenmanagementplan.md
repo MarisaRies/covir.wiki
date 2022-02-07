@@ -85,7 +85,7 @@ Siehe Startseite
    <td>Datum der Erstellung/Änderung DMP, Version
    </td>
    <td>
-<em>&lt;18-01-2022, Version 1.0, Tanja Lüthi></em><p>
+<em>&lt;18-01-2022, Version 1.0, Marisa Ries></em><p>
 <em>&lt;22-01-2022, Version 1.1, Marisa Ries></em><p>
    </td>
   </tr>
