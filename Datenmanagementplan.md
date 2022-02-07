@@ -14,6 +14,8 @@ Projekt ID
    <td>COVIR
    </td>
   </tr>
+</table>
+<table>
   <tr>
    <td>Projekttitel
    </td>
@@ -27,6 +29,8 @@ Projekt ID
 Siehe Startseite
    </td>
   </tr>
+</table>
+<table>
   <tr>
    <td>Projektlaufzeit (Beginn/Ende)
    </td>
