@@ -3,7 +3,7 @@ Mithilfe des ETL-Prozesses (Extract-Transform-Load) wird die (teils universelle)
 1. Extraktion der benötigten Daten aus Quelldatenbank
 2. Transformation der Daten
 3. Laden der Daten in das Data Warehouse
-![](img/ETL&Dataintegrationsmodell.jpag.jpg)
+![](https://github.com/MarisaRies/covir/blob/main/img/ETL-Prozess.png)
 
 
 # Extraktion der benötigten Daten aus Quelldatenbank
