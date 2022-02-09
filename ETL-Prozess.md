@@ -3,6 +3,8 @@ Mithilfe des ETL-Prozesses (Extract-Transform-Load) wird die (teils universelle)
 1. Extraktion der benötigten Daten aus Quelldatenbank
 2. Transformation der Daten
 3. Laden der Daten in das Data Warehouse
+![](img/ETL&Dataintegrationsmodell.jpag.jpg)
+
 
 # Extraktion der benötigten Daten aus Quelldatenbank
 Als Quellenmaterial wurden CSV-Dateien mit generierten Daten des Synthea-Projekts verwendet. Deren Datenstruktur wird im Abschnitt [Quelldatenmodell](https://github.com/MarisaRies/covir/wiki/Quelldatenmodell) erläutert.
