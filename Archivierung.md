@@ -1,20 +1,18 @@
-Die Publikation von [Mark D. Wilkinson](https://doi.org/10.1038/sdata.2016.18) beschreibt als erste wissenschaftliche Arbeit den Sinn und vor allem den Allgemeinen Umgang mit Daten um eine bessere Reproduzierbarkeit zu gewährleisten. 
+Die Publikation von [Mark D. Wilkinson](https://doi.org/10.1038/sdata.2016.18) beschreibt als erste wissenschaftliche Arbeit den Sinn und den Allgemeinen Umgang mit Daten um eine bessere Reproduzierbarkeit zu gewährleisten. 
+Ziel ist Forschung und generierte Ergebnisse auf einen Stand zu bringen auf den jedermann und jede Maschiene zugreifen kann. Durch die Weiterverarbeitung der Daten kann neues Wissen effizient generiert und ausgebaut werden. 
+Hierzu ist ein Datenspreicherungskonzept von Nöten das einer einheitlichen Form folgt und den Fair-Kriterien entspricht. Das Motto lautet „As open as possible, as closed as necessary.“
 
-... TODO ...
+FAIR Prinzip:
 
-und die Forschung und entsprechnende Ergenbnisse auf einen Stand zu bringen auf den prinzipiell jedermann und jede Maschiene zugreifen kann, Daten weiterverarbeitet werden können und neues Wissen effizienter generiert, ausgebaut und ausgetauscht wird. 
-Hierzu ist eine Datenspreicherung von Nöten die einer vereinheitlichenden Form folgt und den Fair-Kriterien entspricht. Das Motto lautet Hierbei „As open as possible, as closed as necessary.“
-
-FAIR Prinzip
-* Findable (Auffindbar), 
-* Accessible (Zugänglich), 
-* Interoperable (Interoperabel) und 
-* Reusable (Wiederverwendbar)
+* Findable (auffindbar), 
+* Accessible (zugänglich), 
+* Interoperable (interoperabel) und 
+* Reusable (wiederverwendbar)
 
 
 ## Findable
-* Code und Dokumentation in GIT-Versionsverwaltung
-* Metadaten im Wiki (z.b. CSV-Modell Beschreibung, Stern-Schema ER-Modell)
+* Code und Dokumentation stehen in der GIT-Versionsverwaltung bereit
+* Metadaten im Wiki (z.b. CSV-Modell Beschreibung, Stern-Schema, ER-Modell)
 * Beschreibung der Arbeitsschritte und Code-Segmente im Wiki bzw. als Textbausteine im Colab-book
 * Externe Referenzen (z.b. SNOMED CT) werden klar aufgezeigt (Link zu SNOMED einfügen)
 
