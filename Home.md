@@ -1,9 +1,5 @@
 # Über COVIR - Covid-19 Increased Risk Facts
-COVIR unterstützt Mediziner im ambulanten und klinischen Bereich dabei, anhand von ML ermittelten Faktoren, Covid-19 erkrankte Patienten schnell und möglichst eindeutig zu identifizieren. 
-
-# Annahmen und Einschränkungen
-Folgende Annahmen wurden hierbei getroffen:
-* Es sind noch keine Antigen- oder PCR-Tests verfügbar
+COVIR unterstützt Mediziner im ambulanten und klinischen Bereich dabei, anhand von ML ermittelten Faktoren, Covid-19 erkrankte Patienten schnell und möglichst eindeutig zu identifizieren. Unter der Annahme, dass noch keine Antigen- oder PCR-Tests verfügbar sind, sollen die Erkenntnisse zu COVID-19-positiven Patienten alleinig von Patientenstammdaten sowie Befunden abhängig gemacht werden.
 
 # Hypothesen
 1. Geriatrische Patienten (65+) erkranken häufiger an Covid-19.
@@ -16,3 +12,8 @@ Definition "schwerer Verlauf":
 * Behandlungsdauer > 6 Tage (siehe careplans)
 * Intubation erfolgt (siehe code 371908008 + reason code 389087006 aus procedures)
 * Art der Aufnahme (stationär + emergency aus encounters)
+
+# Annahmen und Einschränkungen
+Folgende Annahmen wurden hierbei getroffen:
+* Die Patientendaten sind generiert und damit fiktiv, auf eine üblicherweise erforderliche Anonymisierung wurde im technischen Teil verzichtet
+* ... 
