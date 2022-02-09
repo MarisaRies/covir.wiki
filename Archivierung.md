@@ -1,6 +1,6 @@
 Die Publikation von [Mark D. Wilkinson](https://doi.org/10.1038/sdata.2016.18) beschreibt als erste wissenschaftliche Arbeit den Sinn und vor allem den Allgemeinen Umgang mit Daten um eine bessere Reproduzierbarkeit zu gewährleisten. 
 
-...
+... TODO ...
 
 und die Forschung und entsprechnende Ergenbnisse auf einen Stand zu bringen auf den prinzipiell jedermann und jede Maschiene zugreifen kann, Daten weiterverarbeitet werden können und neues Wissen effizienter generiert, ausgebaut und ausgetauscht wird. 
 Hierzu ist eine Datenspreicherung von Nöten die einer vereinheitlichenden Form folgt und den Fair-Kriterien entspricht. Das Motto lautet Hierbei „As open as possible, as closed as necessary.“
