@@ -16,4 +16,4 @@ Definition "schwerer Verlauf":
 # Annahmen und Einschränkungen
 Folgende Annahmen wurden hierbei getroffen:
 * Die Patientendaten sind generiert und damit fiktiv, auf eine üblicherweise erforderliche Anonymisierung wurde im technischen Teil verzichtet
-* ... 
+* Es wurden lediglich die Hypothesen 1, 3 und 5 umgesetzt
