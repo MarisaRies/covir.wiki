@@ -15,7 +15,7 @@ Während der Extraktion werden nur die Tabellen und die Spalten berücksichtigt,
 Um analytische Abfragen im Data-Warehouse zu vereinfachen, wird das relationale Modell der Datenquelle in ein Sternschema transformiert
 Das resultierende Stern-Schema wird im Folgenden erläutert.
 
-Schema-Darstellung
+![ER-Modell des Stern-Schemas im Data-Warehouse](https://github.com/MarisaRies/covir/blob/main/img/ERM-DWH.png)
 Vorteile Sternschema....
 
 ## Normalisierung der Daten
