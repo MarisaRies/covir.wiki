@@ -1,6 +1,6 @@
-Die Publikation von [Mark D. Wilkinson](https://doi.org/10.1038/sdata.2016.18) beschreibt als erste wissenschaftliche Arbeit den Sinn und den Allgemeinen Umgang mit Daten um eine bessere Reproduzierbarkeit zu gewährleisten. 
-Ziel ist Forschung und generierte Ergebnisse auf einen Stand zu bringen auf den jedermann und jede Maschiene zugreifen kann. Durch die Weiterverarbeitung der Daten kann neues Wissen effizient generiert und ausgebaut werden. 
-Hierzu ist ein Datenspreicherungskonzept von Nöten das einer einheitlichen Form folgt und den Fair-Kriterien entspricht. Das Motto lautet „As open as possible, as closed as necessary.“
+Die Publikation von [Mark D. Wilkinson](https://doi.org/10.1038/sdata.2016.18) beschreibt als erste wissenschaftliche Arbeit den Sinn und den allgemeinen Umgang mit Daten, um eine bessere Reproduzierbarkeit zu gewährleisten. 
+Ziel ist es, Forschung und generierte Ergebnisse auf einen Stand zu bringen, auf den jedermann und jede Maschiene zugreifen kann. Durch die Weiterverarbeitung der Daten kann neues Wissen effizient generiert und ausgebaut werden. 
+Hierzu ist ein Datenspreicherungskonzept von Nöten, dass einer einheitlichen Form folgt und den Fair-Kriterien entspricht. Das Motto lautet „As open as possible, as closed as necessary.“
 
 FAIR Prinzip:
 
@@ -17,9 +17,9 @@ FAIR Prinzip:
 * Externe Referenzen (z.b. SNOMED CT) werden klar aufgezeigt (Link zu SNOMED einfügen)
 
 ## Accisible
-* GITHUB als Web-basiertes Werkzeug bietet eine einfache (grafische Benutzeroberfläche), strukturierte (Versionsverwaltung) und sicherer (https) Möglichkeit, auf Daten, Code und Dokumentation zuzugreifen; Es ist keine Anmeldung erforderlich, man kann als annoymer Nutzer zugreifen
+* GITHUB als Web-basiertes Werkzeug bietet eine einfache (grafische Benutzeroberfläche), strukturierte (Versionsverwaltung) und sichere (https) Möglichkeit, auf Daten, Code und Dokumentation zuzugreifen; Es ist keine Anmeldung erforderlich, man kann als annoymer Nutzer zugreifen
 * Lediglich ein Google-Konto ist erforderlich, um auf die "geteilten" CSV-Daten und die Google Colab-Platform zur Ausführung von Code zugreifen zu können
-* Zugriffsberechtigungen werden von den Platformen GITHUB und GOOGLE bereits zur Verfügung gestellt...
+* Zugriffsberechtigungen werden von den Platformen GITHUB und GOOGLE bereits zur Verfügung gestellt.
 * Verwendung ausschließlich von OSS, alle Verwender können ohne weitere Einschränkungen auf Code zugreifen und ausführen (keine individuellen SW-Lizenzen nötig)
 
 ## Interoperable
