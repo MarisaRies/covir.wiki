@@ -21,6 +21,7 @@ Das Ergebnis der Datenextraktion wird in eine Datenbank geladen, welche einen Zw
 Das SQL Skript für die Erstellung des Tabellen-Schemas kann im [Codebereich in Github](https://github.com/MarisaRies/covir/blob/main/sql/1src_db_create_statements.sql) eingesehen werden. 
 
 Im Folgenden ist zusätzlich das ER-Modell der Staging-Datenbank abgebildet:
+
 ![ER-Modell der Staging-Datenbank](https://github.com/MarisaRies/covir/blob/main/img/ERM-StageDB.png)
 
 # Transformation der Daten
@@ -66,23 +67,17 @@ Im Rahmen dieser Projektarbeit wurde das Alter der Patienten vorberechnet und al
 
 Um analytische Abfragen im Data-Warehouse zu vereinfachen, wird das relationale Modell der Datenquelle in ein Sternschema transformiert. Dieses Stern-Schema weißt im Vergleich zum Relationalen Modell einer transaktionalen Datenbank eine höhere Redundanz auf, benötigt mehr Speicherplatz und generiert unter Umständen auch längere Antwortzeiten. Vorteilhaft ist allerdings die flache Darstellung von Hierarchien und die damit einhergehende intuitivere Bedienung. Das OLAP-Modell des Data-Warehouses wird überwiegend zu analytischen Zwecken gelesen, weshalb das Stern-Schema Vorteile bietet. Im Gegensatz dazu muss eine transaktionale Datenbank mit einem OLTP-Modell viele Schreibzugriffe verarbeiten. Eine hohe Redundanz würde diese Schreibzugriffe erheblich erschweren.
 
-Das Snowflake-Schema ist ein Art des Stern-Schemas in einer komplexeren Ausführung. Der Forschungsgegenstand dieser Projektarbeit war recht einfach und lässt sich gut in einem Stern-Schema abbilden (siehe unten). Als zentralen Aspekt wurde die Relation Encounter gewählt, da alle anderen Relationen (Condition, Immunization) sich darauf beziehen und weiterführende Aussagen enthalten.
+Das Snowflake-Schema ist ein Art des Stern-Schemas in einer komplexeren Ausführung. Der Forschungsgegenstand dieser Projektarbeit war recht einfach und lässt sich gut in einem Stern-Schema abbilden (siehe unten). Als zentralen Aspekt wurde die Relation Encounter gewählt, da alle anderen Relationen (Condition, Immunization) sich darauf beziehen und weiterführende Aussagen enthalten. Die Encounter-Relation wurde also um die zusätzlichen Aussagen dieser Relationen ergänzt (Action_Code, Action_Desc). Um statistische Unterscheidungen dieser Daten zu ermöglichen, wurde ebenfalls das Feld Action_Src über die Herkunft des jeweiligen Datensatzes eingefügt.
 
+> Die zentrale Relation des Stern-Schemas sollte alle Daten enthalten, die für analytische Abfragen relevant sind. In unserem Fall ist das in der Relation 'Encounter' vor allem das Feld Action_Code. Die Action_Desc ist dazu redundant und wird eigentlich nur für lesbare Ausgaben benötigt. Dieses Feld könnte daher ohne große Komfort-Verluste in eine separate Relation 'Code' ausgelagert werden. Dies würde erheblichen Speicherplatz sparen. Im Rahmen dieser Projektarbeit wurde auf diese Optimierung verzichtet.
 
+Die Relation 'Patient' wird 1:1 aus der Staging-Datenbank übernommen. Hier ergibt sich kein weiteres Optimierungspotential aus dem Stern-Schema.
 
-
-Das resultierende Stern-Schema wird im Folgenden erläutert.
+Im Folgenden wird das ER-Modell des Stern-Schemas gezeigt.
 
 ![ER-Modell des Stern-Schemas im Data-Warehouse](https://github.com/MarisaRies/covir/blob/main/img/ERM-DWH.png)
 Vorteile Sternschema....
 
-## Normalisierung der Daten
-
-
-## Bereinigung der Daten
-
-
-## Anreichern der Daten
-
-
 # Laden der Daten in das Data Warehouse
+
+Im letzten Schritt werden die aufbereiteten Daten aus der Staging-Datenbank in das Data-Warehouse geladen.
