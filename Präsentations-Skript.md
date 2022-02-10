@@ -42,6 +42,10 @@ Sind die Daten nun „sauber“ werden Sie in das Datawarehouse geladen. Hier k�
 
 Die Tabellen werden hinsichtlich Ihrer enthaltenen Datensätze analysiert und für die Forschungsfragen wichtige Details illustriert, so ist z.B. der Datensatz auf die Altersverteilung und Gesamtzahl der Patienten zu prüfen, es werden die Covid-19 positiv getesteten Patienten untersucht und Altersklassen zugewiesen. Die verschiedenen Datentabellen werden herangezogen, verglichen und auf Übereinstimmung geprüft. Die Diversitäten und der Umfang des Datensatz sind den Schaubildern zu entnehmen. Es fällt eine sehr homogene Verteilung der an Covid-19 positiv getesteten Patienten im Datensatz auf. Das genaue Vorgehen zur Beantwortung der Forschungsfragen ist dem Colabook zu entnehmen und nachzuvollziehen. Es werden entsprechend die Datenliefernden Tabellen miteinander gejond (verbunden) und die Anfrageparameter auf das wesentliche selektiert. Exakte Werte werden auf Basis der relationalen Algebra ermittelt. Der Datensatz befindet sich in einem normalisierten Zustand wird über Primärschlüssel verbunden, Abhängigkeiten der Attribute untereinander wurden aufgelöst. 
 
+## Erläuterungen der Hypothesen
+
+...
+
 # Abschluss
 
 Es erfolgt die Publikation und Vorstellung des Projektes. Die Arbeit wird im GitHub der Öffentlichkeit zur Verfügung gestellt und kann jederzeit weiterbearbeitet und fortgeführt werden. Die Langzeit Archivierung erfolgt nach dem FAIR-Prinzip. 
