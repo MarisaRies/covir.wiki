@@ -110,11 +110,3 @@ Anschließend wurde für die Projektdurchführung der Datenstamm 'COVID-19' sowi
 | | Code | String | :heavy_check_mark: | Code der Immunisierung CVX |
 | | Description | String | :heavy_check_mark: | Beschreibung der Immunisierung |
 | | Cost | Numeric | :heavy_check_mark: | Kosten der Immunisierung |
-
-# Implementierung der Staging-Datenbank
-
-## Tabellenerstellung
-Das SQL Skript für die Erstellung der Tabellen und deren Beziehungen untereinander kann im [Codebereich in Github](https://github.com/MarisaRies/covir/blob/main/sql/1src_db_create_statements.sql) eingesehen werden. 
-
-## ER-Modell
-![ER-Modell der Staging-Datenbank](https://github.com/MarisaRies/covir/blob/main/img/ERM-StageDB.png)
