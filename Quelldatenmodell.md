@@ -3,27 +3,45 @@
 ## Datenstämme
 Bei den im COVIR Projekt genutzten Daten handelt es sich um synthetische Patientendaten, die mit Hilfe des [Synthea-Tools](https://github.com/synthetichealth/synthea) generiert worden sind. Die im Rahmen des Kurses [Datenmanagement und Archivierung im Umfeld der Forschung](https://www.master-bids.hs-mannheim.de/studienangebot/datenmanagement-und-archivierung-im-umfeld-der-forschung.html) bereitgestellten Daten enthielten die folgenden Datenstämme: 
 
-* [Allergie](https://drive.google.com/drive/folders/1JgEbdGT9Zw5J9z1yL-Rvk1JEdIq94Vx9?usp=sharing)
-* [Asthma](https://drive.google.com/drive/folders/1l0TOJNVPKEyeOneZ2Qz6zODBKstMoACQ?usp=sharing)
-* [Mammakarzinom](https://drive.google.com/drive/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe?usp=sharing)
-* [Kolonkarzinom](https://drive.google.com/drive/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe?usp=sharing)
-* [COVID-19](https://drive.google.com/drive/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe?usp=sharing)
-* [Dermatitis](https://drive.google.com/drive/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe?usp=sharing)
-* [Lungenkarzinom](https://drive.google.com/drive/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe?usp=sharing)
-* [Metabolisches Syndrom](https://drive.google.com/drive/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe?usp=sharing)
-
+* Allergie
+* Asthma
+* Mammakarzinom
+* Kolonkarzinom
+* COVID-19
+* Dermatitis
+* Lungenkarzinom
+* Metabolisches Syndrom
 
 ## Datenstruktur der Datenstämme
-Die Datenstämme enthalten prinzipiell die folgenden .csv-Dateien: 
+Jeder Datenstamm enthält die folgenden Relationen. Jede Relation wird dabei durch eine separate CSV-Datei repräsentiert.
 
+* Disease
+* Careplans
+* Conditions
+* Devices
+* Encounters
+* Imaging_studies
+* Immunizations
+* Medications
+* Observations
+* Organizations
+* Patients
+* Payer_transitions
+* Payers
+* Procedures
+* Providers
+* Suppliers
 
-## Ausgewählte .csv-Dateien
-Für die Projektdurchführung wurde der Datenstamm [COVID-19](https://drive.google.com/drive/folders/1-eU8beTG5fc4BYCmy1uRvLJvtzilXtGe?usp=sharing) ausgewählt. Die folgenden .csv-Dateien wurden zur Analyse hinzugezogen:
+Details zur Bedeutung, Struktur und Inhalten jeder einzelnen Relation können der [öffentlichen Dokumentation](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary) entnommen werden
 
-* patients.csv (Patientenstammdaten)
-* encounters.csv (Ursachen einer Untersuchung, z.b. Ambulant oder Notfall...)
-* conditions.csv (Symptome)
-* immunizations.csv (Immunisierungen)
+# Auswahl des Daten-Subsets
+Die Auswahl relevanter Daten orientierte sich an den der Arbeit zugrunde liegenden Hypothesen. Zunächst wurden die Datensätze mittels Pandas Dataframes und SQL-Anfragen in SQLiteOnline analysiert um Ideen für [Hypothesen](https://github.com/MarisaRies/covir/wiki) zu entwickeln.
+Anschließend wurde für die Projektdurchführung der Datenstamm 'COVID-19' sowie folgende Relationen ausgewählt.
+
+* [patients.csv](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#patients) (Patientenstammdaten)
+* [encounters.csv](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#encounters) (Ursachen einer Untersuchung, z.b. Ambulant oder Notfall...)
+* [conditions.csv](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#conditions) (Symptome)
+* [immunizations.csv](https://github.com/synthetichealth/synthea/wiki/CSV-File-Data-Dictionary#immunizations) (Immunisierungen)
 
 ### patients.csv
 | | Spalte | Datentyp | Pflichtfeld | Beschreibung |
