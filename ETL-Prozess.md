@@ -76,7 +76,6 @@ Die Relation 'Patient' wird 1:1 aus der Staging-Datenbank übernommen. Hier ergi
 Im Folgenden wird das ER-Modell des Stern-Schemas gezeigt.
 
 ![ER-Modell des Stern-Schemas im Data-Warehouse](https://github.com/MarisaRies/covir/blob/main/img/ERM-DWH.png)
-Vorteile Sternschema....
 
 # Laden der Daten in das Data Warehouse
 
