@@ -1,7 +1,7 @@
 Für das Project COVIR - COVID-19 Increased Risk Facts
 
 # Kurzbeschreibung des Projektes (Zweckbestimmung)
-## Systematische Beschreibung der geplanten Verarbeitungsvorgänge und der Zwecke der Verarbeitung ggf. einschließlich der von dem Verantwortlichen verfolgten berechtigten Interessen- z. B. Prüfung der Regelbeispiele des Art. 35 Abs. 3 DS-GVO:
+## Systematische Beschreibung der geplanten Verarbeitungsvorgänge und der Zwecke der Verarbeitung ggf. einschließlich der von dem Verantwortlichen verfolgten berechtigten Interessen- z. B. Prüfung der Regelbeispiele des [Art. 35 Abs. 3 DS-GVO](https://dsgvo-gesetz.de/art-35-dsgvo/):
 
 Synthea dient der elektronischen Speicherung von fiktiven Patientendaten. Um dem Prinzip der Datensparsamkeit zu entsprechen, werden im Rahmen des [ETL-Prozesses](https://github.com/MarisaRies/covir/wiki/ETL-Prozess) nur relevante Informationen aus den Quelldaten extrahiert und in das [Stern-Schema](https://github.com/MarisaRies/covir/wiki/ETL-Prozess#5-transformation-von-relationalem-modell-in-stern--oder-snowflake-schema) des Data-Warehouses transformiert. Relevante Informationen sind diese, die der Beantwortung der aufgestellten Hypothesen dienen und folglich einen Projektbezogenen Mehrwert bieten. Es werden keine Daten ohne direkte Zweckbindung erhoben und verwendet, was den Bestimmungen des DS-GVO entspricht.
 
@@ -60,7 +60,7 @@ Anonymisierung und Pseudonymisierung basiert auf dem Einsatz fiktiver Ersatz-Ide
 
 Die Quelldaten, welche sensible Daten enthalten, müssen einem möglichst kleinen Nutzerkreis zugänglich sein. Im Fall dieser Projektarbeit ist der Zugriff auf die einzige Projektmitarbeiterin Marisa Ries beschränkt.
 
-Das Data-Warehouse, in welchem sensible Daten anonymisiert wurden, kann hingegen öffentlich genutzt werden. Eine hohe Zugänglichkeit (nach dem FAIR-Prinzip) erhöht die Relevanz der Arbeit und der Ergebnisse durch potentiell vielfältige Wiederverwendung durch Dritte. Dennoch sollte mindestens eine Identifikation und Registrierung der Nutzer erfolgen. Diese Anforderung leitet sich aus der DS-GVO ab, welche von Nutzern sensibler Daten das Aufweisen eines legitimen Interesses verlangt. Zusätzlich sollten Protokollierungsregeln für Zwecke der aus Art. 5 Abs. 2 DS-GVO resultierenden Rechenschaftspflicht vom Administrator vorgegeben und eingehalten werden, um eine Nachverfolgbarkeit der Datenzugriffe zu gewährleisten.
+Das [Data-Warehouse](https://github.com/MarisaRies/covir/wiki/ETL-Prozess#laden-der-daten-in-das-data-warehouse), in welchem sensible Daten anonymisiert wurden, kann hingegen öffentlich genutzt werden. Eine hohe Zugänglichkeit (nach dem FAIR-Prinzip) erhöht die Relevanz der Arbeit und der Ergebnisse durch potentiell vielfältige Wiederverwendung durch Dritte. Dennoch sollte mindestens eine Identifikation und Registrierung der Nutzer erfolgen. Diese Anforderung leitet sich aus der DS-GVO ab, welche von Nutzern sensibler Daten das Aufweisen eines legitimen Interesses verlangt. Zusätzlich sollten Protokollierungsregeln für Zwecke der aus [Art. 5 Abs. 2 DS-GVO](https://dsgvo-gesetz.de/art-5-dsgvo/) resultierenden Rechenschaftspflicht vom Administrator vorgegeben und eingehalten werden, um eine Nachverfolgbarkeit der Datenzugriffe zu gewährleisten.
 
 # Risiken 
 
@@ -68,7 +68,7 @@ Das Data-Warehouse, in welchem sensible Daten anonymisiert wurden, kann hingegen
 
 Die Beeinträchtigung der Rechte und Freiheiten von Personen deren Daten zur Analyse herangezogen werden spielt im vorliegenden Fall keine Rolle, da es sich um fiktiv generierte Daten handelt.
 
-Die Definition des Risikos findet sich in Art. 24 Abs. 1 S. 1 DS-GVO wie folgt: „Der Verantwortliche setzt unter Berücksichtigung der Art, des Umfangs, der Umstände und der Zwecke der Verarbeitung sowie der unterschiedlichen Eintrittswahrscheinlichkeit und Schwere der Risiken für die Rechte und Freiheiten natürlicher Personen geeignete technische und organisatorische Maßnahmen um“. 
+Die Definition des Risikos findet sich in [Art. 24 Abs. 1 S. 1 DS-GVO](https://dsgvo-gesetz.de/art-24-dsgvo/) wie folgt: „Der Verantwortliche setzt unter Berücksichtigung der Art, des Umfangs, der Umstände und der Zwecke der Verarbeitung sowie der unterschiedlichen Eintrittswahrscheinlichkeit und Schwere der Risiken für die Rechte und Freiheiten natürlicher Personen geeignete technische und organisatorische Maßnahmen um“. 
 Das Risiko ist also in Abhängigkeit zur Eintrittswahrscheinlichkeit zu sehen, was eine Definition bzw Berechnung dieser Wahrscheinlichkeit voraussetzt. Das Ergebnis wird dabei verschiedener Grade eines Risikos zugeschrieben. 
 
 Durch die Verwendung der synthetischen Daten ist eine Übereinstimmung mit realen Patienten unwahrscheinlich. Sollten parallelen gefunden werden ist dies reiner Zufall. Eventuelle Ableitungen von Diagnose- oder Therapieempfehlungen für reale Patienten oder Risiken der Diskriminierung von Patienten durch Erkrankungen entfällt somit.
@@ -118,7 +118,7 @@ Art. 32 DS-GVO schreibt vor, dass unter Berücksichtigung
 
 die Daten geschützt werden.
 
-Laut Art. 32 DS-GVO ist der Datenverarbeitende auch für die Gewährleistung des Schutzes zuständig.
+Laut [Art. 32 DS-GVO](https://dsgvo-gesetz.de/art-32-dsgvo/) ist der Datenverarbeitende auch für die Gewährleistung des Schutzes zuständig.
 Es muss gewährleistet sein das die Sicherheit auch bei einem Physischen oder technischen Zwischenfall eingehalten wird und die Daten reproduzierbar sind.
 Der gesamte Datenverarbeitenden Prozess (Erhebung, Auslesung, Änderung, Speicherung, Löschung) unterliegt den vorgeschriebenen Gesetzen.
 
