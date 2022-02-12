@@ -221,9 +221,9 @@ Eine Übersicht zur Dokumentation findet sich auf der [Startseite](https://githu
 ### Publikation, Verfügbarmachung der Daten
 
 Alle relevanten Daten werden öffentlich zur Verfügung gestellt:
-* Code zur Reproduktion der Daten über GitHub
-* Dokumentation auf GitHub
-* Data-Warehouse auf Google Drive
+* [Code zur Reproduktion der Daten über GitHub](https://github.com/MarisaRies/covir)
+* [Dokumentation auf GitHub](https://github.com/MarisaRies/covir/wiki)
+* [Data-Warehouse auf Google Drive](https://drive.google.com/file/d/18QvF60r-uzENdDhPWhBi9p2MoyQTSRTE/view?usp=sharing)
 
 Sensible Daten wie die CSV-Quelldaten sind davon ausgenommen und sind nur den Projektmitarbeitern über einen privaten Google Drive Ordner zugänglich.
 
