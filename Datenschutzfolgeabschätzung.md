@@ -42,7 +42,7 @@ Weitere Informationen und Metadaten zu den gespeicherten Daten ergeben sich aus 
 
 ## Gibt es eine Anonymisierung/ Pseudonymisierung/ Verschlüsselung der Daten?
 
-Die Verarbeitung personenbezogener Daten zu Analysezwecken im Data-Warehouse erfordert zwingend eine Anonymisierung oder Pseudonymisierung sowie eine Verschlüsselung der Zugriffswege.
+Die Verarbeitung personenbezogener Daten zu Analysezwecken im [Data-Warehouse](https://github.com/MarisaRies/covir/wiki/ETL-Prozess#laden-der-daten-in-das-data-warehouse) erfordert zwingend eine Anonymisierung oder Pseudonymisierung sowie eine Verschlüsselung der Zugriffswege.
 
 Anonymisierung wird gewählt, wenn die Daten nicht mehr auf reale Patienten zurückgeführt werden können. Die realen Patienten-Identifikatoren (Id, Name, Adresse, etc.) werden durch neue generierte Identifikatoren ersetzt (für Primär- und Fremdschlüssel-Verwendungen).Zusätzlich muss für bestimmte Stammdatenattribute eine Vergröberung eingesetzt werden, damit der Patient nicht anhand sekundäre Informationen (wie eine konkrete Adresse) identifiziert werden kann. Eine Vergröberung könnte die Adresse alleinig auf Postleitzahlengebiete reduzieren. Bestenfalls werden Attribute wie Name und Adresse nicht verwendet, wenn sich nicht zwingend für die statistische Analyse benötigt werden.
 
