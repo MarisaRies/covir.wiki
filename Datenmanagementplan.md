@@ -1,4 +1,4 @@
-# Projekttitel: Covid-19 Increased Risk Facts
+# Projekttitel: Covid-19 Increased Risk Facts (COVIR)
 
 # 1. Administrative Daten
 
@@ -212,30 +212,21 @@ Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die 
 * Das [Quelldatenmodell](https://github.com/MarisaRies/covir/wiki/Quelldatenmodell) wird umfangreich mit Herkunft und allen verfügbaren Metadaten beschrieben
 * Das Schema der Staging-Datenbank sowie des Data-Warehouses werden im Rahmen des [ETL-Prozesses](https://github.com/MarisaRies/covir/wiki/ETL-Prozess) beschrieben
 
+Eine detaillierte Dokumentation des implementierten Codes zur Verarbeitung der Daten findet sich in der [Code-Dokumentation](https://github.com/MarisaRies/covir/wiki/Code-Dokumentation).
 
-wird angefertigt und gespeichert in… in Zusammenarbeit mit …
-Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
-
-Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
-Auflistung aller generierten relevanten (Roh-) Datensätze 
-Auflistung aller relevanten Methoden, Programme, log-files
-Auflistung der Ergebnisdateien
-Metadaten werden in einem XML Schema zur Verfügung gestellt.
-
+Eine Übersicht zur Dokumentation findet sich auf der [Startseite](https://github.com/MarisaRies/covir/wiki)
 
 ## 3.4. Data Sharing
 
 ### Publikation, Verfügbarmachung der Daten
 
-Alle Daten werden verfügbar gemacht. Aber es wird verschiedene Zugriffslevel geben. Anonymisierte Daten sind offen verfügbar. Sensitive Daten sind nicht öffentlich zugänglich aufgrund des Datenschutzgesetzes. Zugang kann beantragt werden über …
+Alle relevanten Daten werden öffentlich zur Verfügung gestellt:
+* Code zur Reproduktion der Daten über GitHub
+* Dokumentation auf GitHub
+* Data-Warehouse auf Google Drive
 
-Die Verfügbarmachung und Bereitstellung der Daten erfolgt über das Repositorium xx.
-Lizenztyp: Creative Commons CC BY Lizenz.
-Urheberrechte: ?
-
+Sensible Daten wie die CSV-Quelldaten sind davon ausgenommen und sind nur den Projektmitarbeitern über einen privaten Google Drive Ordner zugänglich.
 
 ### Langzeitarchivierung
 
-Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über das HLU in der heiCloud der Universität Heidelberg. Zusätzlich werden die Projektergebnisse und alle relevanten Forschungsdaten für xx Jahre wo abgelegt.
-Die zu erwartende Gesamtgröße beträgt maximal xx GB.
-Zusätzlich werden alle Daten intern abgelegt unter ….
+Wie in den Regeln zur guten wissenschaftlichen Praxis der DFG vorgesehen, werden die Forschungsdaten für mind. 10 Jahre archiviert. Die Langzeitarchivierung erfolgt über einen öffentlich zugänglichen Ordner in Google Drive sowie auf GitHub.
