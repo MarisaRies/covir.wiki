@@ -102,15 +102,15 @@ In unserem Projekt ist ein geringes Risiko anzunehmen, da die Wahrscheinlichkeit
 
 ## Welche Schutzmaßnahmen werden ergriffen um die Risiken zu neutralisieren?
 
-Die potentiell sensiblen Quelldaten sollten einem möglichst kleinem Personenkreis zugänglich sein. Im vorliegenden Projekt stellen die CSV-Quelldaten solche sensiblen Daten dar. Diese sind nur lokal in einem Google Drive vorhanden und können nur von den Projektmitarbeitern verwendet werden.
+Die potentiell sensiblen [Quelldaten](https://github.com/MarisaRies/covir/wiki/Quelldatenmodell) sollten einem möglichst kleinem Personenkreis zugänglich sein. Im vorliegenden Projekt stellen die CSV-Quelldaten solche sensiblen Daten dar. Diese sind nur lokal in einem Google Drive vorhanden und können nur von den Projektmitarbeitern verwendet werden.
 
 Die Verarbeitung erfolgt ausschließlich für festgelegte, eindeutige und legitime Zwecke.  
 Die Datenverarbeitung ist dem Zweck angemessen sowie auf das notwendige Maß beschränkt.
-Eine begrenzte Speicherfrist liegt für 10 Jahre vor und richtet sich nach den gesetzlichen Vorgaben  § 630f BGB.
+Eine begrenzte Speicherfrist liegt für 10 Jahre vor und richtet sich nach den gesetzlichen Vorgaben  [§ 630f BGB](https://www.gesetze-im-internet.de/bgb/__630f.html).
 Fällt die Risikobewertung hoch aus kann eine Speicherung von bis zu 30 Jahren erfolgen (§ 199 Abs. 2 BGB) um im Falle eines Zivilprozesses die Möglichkeit des Nachweises anbringen zu können.
 
 Höchste Priorität hat der Schutz personenbezogener Daten, Ziel der DS-GVO ist es die Daten nach einem risikoorientierten Ansatz zu schützen
-Art. 32 DS-GVO schreibt vor, dass unter Berücksichtigung
+[Art. 32 DS-GVO](https://dsgvo-gesetz.de/art-32-dsgvo/) schreibt vor, dass unter Berücksichtigung
 * des Stands der Technik,
 * der Implementierungskosten,
 * der Art, des Umfangs, der Umstände und der Zwecke der Verarbeitung sowie
