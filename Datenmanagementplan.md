@@ -147,7 +147,7 @@ Die statistische Analyse erfolgt mit …<TODO>
 ### Maßnahmen zur Qualitätssicherung
 Qualitätssicherung muss unter den Aspekten Struktur und Semantik betrieben werden.
 Strukturelle Qualitätssicherung wurde im obigen Absatz beschrieben. Da die verwendeten Daten generiert sind, werden keine Schritte notwendig.
-Semantische Qualitätssicherung dient der Klärung, ob die erhobenen Daten zur Analyse der aufgestellten Hypothesen taugen oder nicht. Hier ist vor allem eine ausreichende Datenvarianz sowie notwendige Attribute zu berücksichtigen. Die semantische Qualität der Daten wurde Stichprobenhaft mittels SQL Anfragen geprüft und für gut befunden. 
+Semantische Qualitätssicherung dient der Klärung, ob die erhobenen Daten zur Analyse der aufgestellten Hypothesen taugen oder nicht [("Fitness for use")](https://www.youtube.com/watch?v=Ep16j0jjWro&t=2437s). Hier ist vor allem eine ausreichende Datenvarianz sowie notwendige Attribute zu berücksichtigen. Die semantische Qualität der Daten wurde Stichprobenhaft mittels SQL Anfragen geprüft und für gut befunden. Eine generische Qualitätsüberprüfung, nach der Sinnhaftigkeit der (Mess-)Werte wurde nicht durchgeführt.
 
 ## 3.2. Datenspeicherung und Datenzugriff
 
