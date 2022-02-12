@@ -10,3 +10,13 @@ COVIR unterstützt Mediziner im ambulanten und klinischen Bereich dabei, durch S
 Folgende Annahmen wurden hierbei getroffen:
 * Die Patientendaten sind generiert und damit fiktiv, auf eine üblicherweise erforderliche Anonymisierung wurde im technischen Teil verzichtet
 * Es wurden lediglich die Hypothesen 1 und 2 umgesetzt
+
+# Inhaltsverzeichnis
+
+1. [Datenmanagementplan](https://github.com/MarisaRies/covir/wiki/Datenmanagementplan)
+2. [Quelldatenmodell](https://github.com/MarisaRies/covir/wiki/Quelldatenmodell)
+3. [ETL Prozess](https://github.com/MarisaRies/covir/wiki/ETL-Prozess)
+4. [Datenschutzfolgeabschätzung](https://github.com/MarisaRies/covir/wiki/Datenschutzfolgeabsch%C3%A4tzung)
+5. [Archivierung](https://github.com/MarisaRies/covir/wiki/Archivierung)
+6. [Code-Dokumentation](https://github.com/MarisaRies/covir/wiki/Code-Dokumentation)
+7. [Präsentations Skript](https://github.com/MarisaRies/covir/wiki/Pr%C3%A4sentations-Skript)
