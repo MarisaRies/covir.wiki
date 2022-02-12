@@ -53,7 +53,7 @@ Im Rahmen dieser Projektarbeit werden nur Daten aus einer Quelle verwendet. Eine
 ## 3. Bereinigung von Daten
 Im Rahmen der Bereinigung sollen alle nicht gewollten Daten entfernt werden oder Lücken gefüllt werden. Hierzu zählt zum Beispiel die Anonymisierung oder Pseudonymisierung der Daten (siehe Details in der [Datenschutzfolgeabstimmung](https://github.com/MarisaRies/covir/wiki/Datenschutzfolgeabsch%C3%A4tzung#gibt-es-eine-anonymisierung-pseudonymisierung-verschl%C3%BCsselung-der-daten))
 
-Auf die Implementierung der Anonymisierung wurde im Rahmen der Projektarbeit verzichtet.
+Auf die Implementierung der Anonymisierung wurde im Rahmen der Projektarbeit verzichtet. Die Daten wurden Vergröbert und Selektiert, dass automatisch eine Anonymisierung erfolgte, ohne die statistischen Analysen zu beeinträchtigen.
 
 Ein weiteres Beispiel wäre das Auffüllen von NULL-Werten mit einem Standard-Wert oder '0' um statistische Berechnungen zu vereinfachen.
 
