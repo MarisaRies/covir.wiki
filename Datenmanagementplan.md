@@ -194,14 +194,26 @@ Zusätzliche Backups werden nicht durchgeführt.
 
 ### Zugriffssicherheit
 
-Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers
-Beschreibung des Rechtemanagements (Beratung IT?)
+Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers werden von den jeweiligen Plattformen (Google, GitHub) zur Verfügung gestellt und genutzt.
 
+Es werden 2 verschiedene Rollen definiert
+* Projektmitarbeiter (intern)
+* Projektnutzer (extern)
 
+Die Projektmitarbeiter haben vollen Zugriff auf das GitHub Repository um Änderungen einzupflegen. Zusätzlich haben sie über ein Google-Konto Zugriff auf private Daten (CSV + Staging-Datenbank).
+
+Die Projektnutzer können vollumfänglich lesend auf das GitHub Repository zugreifen sowie auf das öffentlich geteilte Data-Warehouse über Google Drive. Die entsprechenden Pfade sind im Jupiter-Notebook gepflegt.
 
 ## 3.3. Datendokumentation und Metadaten erstellen
-Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in… in Zusammenarbeit mit …
+
+Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse werden im Wiki zur Verfügung gestellt
+* Das [Quelldatenmodell](https://github.com/MarisaRies/covir/wiki/Quelldatenmodell) wird umfangreich mit Herkunft und allen verfügbaren Metadaten beschrieben
+* Das Schema der Staging-Datenbank sowie des Data-Warehouses werden im Rahmen des [ETL-Prozesses](https://github.com/MarisaRies/covir/wiki/ETL-Prozess) beschrieben
+
+
+wird angefertigt und gespeichert in… in Zusammenarbeit mit …
 Eine zusätzliche Dokumentation der Forschungsdaten erfolgt über Schlagwörter nach fachspezifischen Thesauri xy
+
 Folgende Dateien werden erstellt unter Beschreibung der benutzten Datenelemente und Formate und Metadaten:
 Auflistung aller generierten relevanten (Roh-) Datensätze 
 Auflistung aller relevanten Methoden, Programme, log-files
