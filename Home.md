@@ -1,5 +1,5 @@
 # Über COVIR - Covid-19 Increased Risk Facts
-COVIR unterstützt Mediziner im ambulanten und klinischen Bereich dabei, anhand von Sekundärdatennutzung, Covid-19 erkrankte Patienten schnell und möglichst eindeutig zu identifizieren. Unter der Annahme, dass noch keine Antigen- oder PCR-Tests verfügbar sind, sollen die Erkenntnisse zu COVID-19-positiven Patienten alleinig von Patientenstammdaten sowie Befunden abhängig gemacht werden. Die Daten wurden an Hand des Grundsatzes "Fitness for uns" ausgewählt und folgende Hypothesen generiert.
+COVIR unterstützt Mediziner im ambulanten und klinischen Bereich dabei, durch Sekundärdatennutzung, Covid-19 erkrankte Patienten schnell und möglichst eindeutig zu identifizieren. Unter der Annahme, dass noch keine Antigen- oder PCR-Tests verfügbar sind, sollen die Erkenntnisse zu COVID-19-positiven Patienten alleinig von Patientenstammdaten sowie Befunden abhängig gemacht werden. Die Daten wurden an Hand des Grundsatzes "Fitness for uns" ausgewählt und folgende Hypothesen generiert.
 
 # Hypothesen
 1. Geriatrische Patienten (65+) erkranken häufiger an Covid-19.
