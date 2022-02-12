@@ -19,7 +19,7 @@ Projekt ID
 </table>
 
 ## Projektbeschreibung mit Datensatzbeschreibung:
-COVIR unterstützt Mediziner im ambulanten und klinischen Bereich dabei, anhand von ML ermittelten Faktoren, Covid-19 erkrankte Patienten schnell und möglichst eindeutig zu identifizieren.
+COVIR unterstützt Mediziner im ambulanten und klinischen Bereich dabei, anhand von einer sekundären Datenanalyse ermittelte Faktoren, Covid-19 erkrankte Patienten schnell und möglichst eindeutig zu identifizieren.
 
 <table>
   <tr>
