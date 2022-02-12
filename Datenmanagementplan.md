@@ -123,26 +123,39 @@ marisa.ries@master-bids.de
 Die Analyse basiert auf generierten Daten des Synthea-Projekts. Übliche Regelungen zur Verarbeitung von Gesundheitsdaten (nach DSGVO) entfallen daher bei diesem Projekt. Ebenso sind Einwilligungen von Patienten zur Verwendung von Daten nicht notwendig.
 
 ### Folgende Variablen werden erhoben:
+
 Zur Klärung der aufgestellten Hypothesen werden folgende Daten erhoben:
 * Patientenstammdaten
-* Daten zu medizinischen Untersuchungen (z.b. Grund/Art der Untersuchung, festgestellte Symptome, etc..)
-* Laborwerte von Patienten, die im Nachgang zu einer Untersuchung erhoben und festgestellt werden
-* Angewandte medizinische Behandlungsmethoden
-* Medikamentengaben und Impfungen
-* Implantierte medizinische Geräte (z.b. Stents, Herzschrittmacher, etc.)
+* Daten zu medizinischen Untersuchungen (z.b. Grund/Art der Untersuchung, festgestellte Symptome, verabreichte Impfungen etc..)
 
 Eine detaillierte Dokumentation der Datenstruktur und Datentypen wird auf der Seite [Quelldatenmodell](https://github.com/Fuenfgeld/DMA2022TeamB/wiki/Quelldatenmodell) bereitgestellt.
 
-### Verarbeitungsschritte der Rohdaten und Datenanalyse
+Im Rahmen der [Datenschutzfolgeabschätzung](https://github.com/MarisaRies/covir/wiki/Datenschutzfolgeabsch%C3%A4tzung) wird weiterhin erläutert, welche Ursachen der Datenselektion zu Grunde liegen, welche Risiken mit den gewählten Daten zusammenhängen und welche Sicherungsmaßnahmen ergriffen wurden.
+
+### Verarbeitungsschritte der Rohdaten
+
+Dem Projekt lagen verschiedene CSV-Dateien zu Grunde, welche anhand eines [ETL-Prozesses](https://github.com/MarisaRies/covir/wiki/ETL-Prozess) in ein Data-Warehouse überführt wurden.
+
 Üblicherweise müssen Rohdaten aufwendig aufbereitet werden, damit diese im Rahmen einer wissenschaftlichen Untersuchung konsistente und unverfälschte Ergebnisse liefern. Dazu zählt
+* Auswahl relevanter Datenquellen
 * Transformation in einheitliches Datenformat
 * Bereinigung von Daten (eventuell Füllen von Lücken, korrigieren von Datenfehlern, etc.)
 * Normierung von Daten (falls Werte in verschiedenen Maßeinheiten vorliegen oder unterschiedliche Skalen verwendet wurden).
-* Anonymisierung oder Pseudonymisierung von Daten zum Schutz der originären Patienten
+* Anonymisierung oder Pseudonymisierung von Daten im Sinne des Datenschutzes
 
-Die Verwendung von synthetisch erzeugten Daten, welche nach einheitlichen Regeln generiert werden, machen die oben beschriebenen Maßnahmen zur Sicherung der Datenqualität überflüssig.
+Die Verwendung von synthetisch erzeugten Daten, welche nach einheitlichen Regeln generiert werden, machen die oben beschriebenen Maßnahmen zur Sicherung der Datenqualität überflüssig. Exemplarisch wurden Prüfungen zur Qualitätssicherung durchgeführt und im Rahmen des [ETL-Prozesses](https://github.com/MarisaRies/covir/wiki/ETL-Prozess) dokumentiert.
 
-Die statistische Analyse erfolgt mit …<TODO>
+Eine Transformation des OLTP-konformen relationalen Schemas der Quelldaten in ein OLAP-konformes Modell des Data-Warehouses wurde ebenso durchgeführt und dokumentiert. Dies beinhaltet neben einer Konvertierung in ein Stern-Schema auch die Anreichung der Daten durch Aggregate (z.b. Berechnung Patientenalter).
+
+### Schritte zur Datenanalyse
+
+Die deskriptive Analyse erfolgt mit Pandas Data Frames, welche mit Daten aus dem Data-Warehouse befüllt werden. Pandas bietet hierfür verschieden Funktionen um den Datensatz statistisch auszuwerten, zum Beispiel Aufschlüsselung der Werteverteilung, Anzeige der Null-Referenzen, Analyse der Datentypen und Dimensionen (Spalten).
+
+Im Rahmen der explorativen Analyse wurden Ideen für potentielle Hypothesen verfolgt. Pandas bietet dabei viele Funktionen wie Aggregation, Identifikation oder Ersetzung von Werten. Die Bibliotheken Seaborn und Matplotlib helfen bei der grafischen Auswertung der DataFrames mittels einer Vielzahl von Diagrammen.
+
+Zusätzlich wurden spezifische SQL Anfragen formuliert, um Relation-übergreifende Auswertungen zu machen.
+
+Mit wachsendem Verständnis über den Datensatz ließen sich dann interessante Hypothesen ableiten.
 
 ### Maßnahmen zur Qualitätssicherung
 Qualitätssicherung muss unter den Aspekten Struktur und Semantik betrieben werden.
@@ -151,27 +164,40 @@ Semantische Qualitätssicherung dient der Klärung, ob die erhobenen Daten zur A
 
 ## 3.2. Datenspeicherung und Datenzugriff
 
-
 ### Datenorganisation inklusive Versionierung
 
-Die Ordnerstruktur ist hierarchisch klar organisiert.
-Dateien sind eindeutig identifiziebar und versioniert gemäß der Namenskonvention:
-<Projektname>_<Datensatzname>_ID_Version
+Im Projekt werden 6 hauptsächliche Entitäten von Daten verwendet
+* Quelldaten als CSV Dateien
+* Staging-Datenbank als Zwischenspeicher für die Transformation
+* Data-Warehouse als Arbeits-Datenbank
+* Jupiter-Notebook als ausführbarer Code
+* Projektdokumentation
+* Projektorganisation
 
-Die Daten werden mit den Formaten xy,generiert, xy aufbewahrt und xy verfügbar gemacht.
+Quelldaten (CSV), Staging-Datenbank sowie Data-Warehouse (je eine SQLlite-Datenbank) werden aufgrund ihrer Größe im Google Drive gespeichert. Das Data-Warehouse wird zusätzlich öffentlich mit anderen Nutzern geteilt. Diese Daten sind nicht versioniert, liegen also stets nur in ihrer aktuellsten Form vor.
 
+Das Jupiter-Notebook wird auf der Platform Google Colab ausgeführt und in GitHub gespeichert und versioniert. Das Notebook greift auf ein SQL-Skript zu welches im GitHub Projekt im Ordner /sql gespeichert und versioniert ist.
 
+Die Projektdokumentation erfolgt über die Wiki-Funktion von GitHub. Im Wiki sind verschiedene Abbildungen eingebettet, die im Ordner /img abgelegt und versioniert sind.
+
+Die Projektorganisation erfolgt über ein Kanban-Board von GitHub.
+
+Da das GitHub-Projekt öffentlich ist, sind Jupiter-Notebook, Wiki und Kanban-Board öffentlich zugänglich.
 
 ### Datenerhaltung (inkl. Speicherung und Backup)
 
-Speicherung und Backup werden während der Projektlaufzeit durch den Studienleiter/Projektleiter in Kooperation mit dem HLZ sichergestellt.
-Das Backup erfolgt 1mal wöchentlich.
+Die Datenbanken und CSV-Daten auf Google Drive unterliegen den standardmäßigen Sicherungsmaßnahmen des Betreibers, welche auch eine redundante Speicherung in einer verteilten Datenbank vorsehen.
 
+Die Inhalte auf GitHub unterliegen ebenso Sicherungsmaßnahmen des Betreibers.
+
+Zusätzliche Backups werden nicht durchgeführt.
 
 ### Zugriffssicherheit
 
 Technische und organisatorische Schutzmaßnahmen der Daten (Verschlüsselung, Passwortschutz, Firewall, …), auch während des Transfers
 Beschreibung des Rechtemanagements (Beratung IT?)
+
+
 
 ## 3.3. Datendokumentation und Metadaten erstellen
 Eine Dokumentation der Forschungsdaten und damit verbundenen Metadaten für die (Roh-) Datensätze, die Transformationen sowie der Ergebnisse wird angefertigt und gespeichert in… in Zusammenarbeit mit …
