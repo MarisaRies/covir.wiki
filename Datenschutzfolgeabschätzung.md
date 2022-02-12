@@ -52,9 +52,9 @@ Im Anwendungsfall COVIR ist keine Rückübertragung der gewonnen Erkentnisse auf
 
 Einer Anonymisierung oder Pseudonymisierung sollte immer eine Plausibilitätsprüfung der relevanten Daten vorausgehen, um eventuelle Dopplungen oder Lücken bei den Identifikatoren auszuschließen und die Konsistenz und Nützlichkeit der Daten zu erhalten.
 
-Weiterhin sollte eine Anonymisierung oder Pseudonymisierung mit einer Verschlüsselung des Zugriffs verbunden werden. Dies beinhaltet Verschlüsselung von Systemen, auf welchen die Prozesse zur Abstraktion durchgeführt werden sowie Verschlüsselung der Zugriffsprotokolle.
+Weiterhin sollte eine Anonymisierung oder Pseudonymisierung mit einer Verschlüsselung des Zugriffs verbunden werden. Dies beinhaltet eine Verschlüsselung von Systemen, auf welchen die Prozesse zur Abstraktion durchgeführt werden sowie eine Verschlüsselung der Zugriffsprotokolle.
 
-Anonymisierung und Pseudonymisierung basiert auf dem Einsatz fiktiver Ersatz-Identifikatoren. Die verwendeten Werkzeuge sollten hierbei ein hohes Maß an Zufälligkeit bei der Generierung gewährleisten, damit die generierten Ersatz-Identifikatoren weder vorhersagbar noch erratbar sind. Die Verwendung von Standard-Hash-Funktionen wird aufgrund ihrer Robustheit und Erprobtheit weitläufig empfohlen.
+Anonymisierung und Pseudonymisierung basiert auf dem Einsatz fiktiver Ersatz-Identifikatoren. Die verwendeten Werkzeuge sollten hierbei ein hohes Maß an Zufälligkeit bei der Generierung gewährleisten, damit die generierten Ersatz-Identifikatoren weder vorhersagbar noch erratbar sind._** Die Verwendung von Standard-Hash-Funktionen wird aufgrund ihrer Robustheit und Erprobtheit weitläufig empfohlen.**_
 
 ## Wer hat Zugriff?
 
