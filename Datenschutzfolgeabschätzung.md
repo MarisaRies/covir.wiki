@@ -54,7 +54,7 @@ Einer Anonymisierung oder Pseudonymisierung sollte immer eine Plausibilitätspr�
 
 Weiterhin sollte eine Anonymisierung oder Pseudonymisierung mit einer Verschlüsselung des Zugriffs verbunden werden. Dies beinhaltet eine Verschlüsselung von Systemen, auf welchen die Prozesse zur Abstraktion durchgeführt werden sowie eine Verschlüsselung der Zugriffsprotokolle.
 
-Anonymisierung und Pseudonymisierung basiert auf dem Einsatz fiktiver Ersatz-Identifikatoren. Die verwendeten Werkzeuge sollten hierbei ein hohes Maß an Zufälligkeit bei der Generierung gewährleisten, damit die generierten Ersatz-Identifikatoren weder vorhersagbar noch erratbar sind._** Die Verwendung von Standard-Hash-Funktionen wird aufgrund ihrer Robustheit und Erprobtheit weitläufig empfohlen.**_
+Anonymisierung und Pseudonymisierung basiert auf dem Einsatz fiktiver Ersatz-Identifikatoren. Die verwendeten Werkzeuge sollten hierbei ein hohes Maß an Zufälligkeit bei der Generierung gewährleisten, damit die generierten Ersatz-Identifikatoren weder vorhersagbar noch erratbar sind. Die Verwendung von Standard-Hash-Funktionen wird aufgrund ihrer Robustheit und Erprobtheit weitläufig empfohlen.
 
 ## Wer hat Zugriff?
 
