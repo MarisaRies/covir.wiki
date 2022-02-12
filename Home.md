@@ -3,7 +3,7 @@ COVIR unterstützt Mediziner im ambulanten und klinischen Bereich dabei, durch S
 
 # Hypothesen
 1. Geriatrische Patienten (65+) erkranken häufiger an Covid-19.
-2. Patienten mit Fieber, Hypoxämie und Tachykardie haben eine hohe Wahrscheinlichkeit an Covid-19 erkrankt zu sein.
+2. Patienten mit Fieber, Atemnot und Geschmacksverlust haben eine hohe Wahrscheinlichkeit an Covid-19 erkrankt zu sein.
 3. Die Mortalität von Covid-19 ist geringer als 5%
 
 # Annahmen und Einschränkungen
