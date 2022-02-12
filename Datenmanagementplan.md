@@ -184,6 +184,8 @@ Die Projektorganisation erfolgt über ein Kanban-Board von GitHub.
 
 Da das GitHub-Projekt öffentlich ist, sind Jupiter-Notebook, Wiki und Kanban-Board öffentlich zugänglich.
 
+Die Datenorganisation und Archivierung folgt den FAIR-Prinzipien und wird unter [Archivierung](https://github.com/MarisaRies/covir/wiki/Archivierung) näher erläutert.
+
 ### Datenerhaltung (inkl. Speicherung und Backup)
 
 Die Datenbanken und CSV-Daten auf Google Drive unterliegen den standardmäßigen Sicherungsmaßnahmen des Betreibers, welche auch eine redundante Speicherung in einer verteilten Datenbank vorsehen.
