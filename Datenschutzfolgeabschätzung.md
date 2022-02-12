@@ -27,12 +27,12 @@ Es werden Gesundheitsdaten (z.b. Symptome von Patienten) verarbeitet
 
 ### Welche Personenbezogene Daten werden erfasst?
 Das Quelldatenmaterial (CSV-Daten) bietet sehr umfangreiche personenbezogene Daten, beginnend von Patientenstammdaten (Name, Alter, Geschlecht, Herkunft) über individuell erhobene Gesundheitsparameter (Symptome, Immunisierungen etc…).
-Die aufgestellten Hypothesen erfordern die Speicherung und Verarbeitung eines Teils dieser Informationen. Die Daten-Extraktion und -Analyse sowie Speicherung im Stern-Schema des Data-Warehouses wird auf diese Daten reduziert.
+Die aufgestellten Hypothesen erfordern die Speicherung und Verarbeitung eines Teils dieser Informationen. Die Daten-Extraktion und -Analyse sowie Speicherung im [Stern-Schema des Data-Warehouses](https://github.com/MarisaRies/covir/wiki/ETL-Prozess#5-transformation-von-relationalem-modell-in-stern--oder-snowflake-schema) wird auf diese Daten reduziert.
 
 Patientenstammdaten (Identifikatoren und demografische Daten)
-* Patientenreferenz (anonymisiert)
-* Geburtstag, Todestag (optional)
-* Alter (errechnet)
+* [Patientenreferenz](https://github.com/MarisaRies/covir/wiki/Quelldatenmodell#patientscsv) (anonymisiert)
+* [Geburtstag, Todestag](https://github.com/MarisaRies/covir/wiki/Quelldatenmodell#patientscsv) (optional)
+* [Alter](https://github.com/MarisaRies/covir/wiki/Quelldatenmodell#patientscsv) (errechnet)
 
 Gesundheitsparameter
 * Festgestellte Symptome (z.b. Fieber, Husten, COVID-19-Positivität,...)
