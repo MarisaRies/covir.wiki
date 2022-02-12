@@ -40,4 +40,4 @@ FAIR Prinzip:
 * Das COVIR-Projekt ist in GitHub öffentlich verfügbar und kann von jedem kopiert werden. Das Quellprojekt kann entsprechend der Open-Source-Entwicklungsparadigmen von externen Entwicklungen profitieren (Rückspielen externer Entwicklungen aus einer Fork)
 * Garantierte Bereitstellung von Code + Doku über GitHub und Daten über Google für min. 10 Jahre
 * Beschreibung der verwendeten Software-Bibliotheken und der verwendeten Versionen um Ausführbarkeit zu garantieren
-* Detaillierte Beschreibung des Ablaufs des ETL-Prozesses und Aufbau (Tabellen-Schema) des Date-Warehouses in der Dokumentation (Projekt-Wiki) um für dritte jederzeit nachvollziehbar zu sein und eigene Abfragen zu ermöglichen
+* Detaillierte Beschreibung des Ablaufs des [ETL-Prozesses](https://github.com/MarisaRies/covir/wiki/ETL-Prozess) und Aufbau (Tabellen-Schema) des Date-Warehouses in der Dokumentation [(Projekt-Wiki)](https://github.com/MarisaRies/covir/wiki) um für dritte jederzeit nachvollziehbar zu sein und eigene Abfragen zu ermöglichen
