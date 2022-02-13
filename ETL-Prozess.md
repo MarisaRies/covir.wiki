@@ -71,7 +71,7 @@ Das Snowflake-Schema ist ein Art des Stern-Schemas in einer komplexeren Ausführ
 
 > Die zentrale Relation des Stern-Schemas sollte alle Daten enthalten, die für analytische Abfragen relevant sind. In unserem Fall ist das in der Relation 'Encounter' vor allem das Feld Action_Code. Die Action_Desc ist dazu redundant und wird eigentlich nur für lesbare Ausgaben benötigt. Dieses Feld könnte daher ohne große Komfort-Verluste in eine separate Relation 'Code' ausgelagert werden. Dies würde erheblichen Speicherplatz sparen. Im Rahmen dieser Projektarbeit wurde auf diese Optimierung verzichtet.
 
-Die Relation 'Patient' wird 1:1 aus der Staging-Datenbank übernommen. Hier ergibt sich kein weiteres Optimierungspotential aus dem Stern-Schema.
+Die Relation 'Patient' wird nahezu 1:1 aus der Staging-Datenbank übernommen. Es wird lediglich die Spalte 'Alter' mit dem vorberechneten Patientenalter hinzugefügt. Dieser Wert wird später in der Analyse oft benötigt und soll die Anfragen vereinfachen und beschleunigen.
 
 Im Folgenden wird das ER-Modell des Stern-Schemas gezeigt.
 
